@@ -6,18 +6,14 @@
 curl -fsSL https://get.edulution.io/installer | sudo bash
 ```
 
-### Branch auf einem Testserver installieren
+### Eigene Installation
 
-Warte nach dem Push auf den erfolgreichen Workflow **Build docker image**. Anschließend können Script, Konfigurationsvorlagen und das Image aus demselben Branch installiert werden:
+Nach einem erfolgreichen Docker-Workflow:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Supergamerx3000/edulution-installer/BRANCH/apps/public-page/public/installer \
-  | sudo bash -s -- --branch BRANCH \
-      --image ghcr.io/supergamerx3000/edulution-installer \
-      --source-repository Supergamerx3000/edulution-installer
+curl -fsSL https://raw.githubusercontent.com/Supergamerx3000/edulution-installer/fix/letsencrypt-installer/apps/public-page/public/installer \
+  | sudo bash -s -- --branch fix/letsencrypt-installer
 ```
-
-`BRANCH` durch den Namen des gepushten Branches ersetzen. Das Paket auf GHCR muss für den Testserver lesbar sein; bei einem privaten Paket vorab mit `docker login ghcr.io` anmelden.
 
 ## Project Structure
 
